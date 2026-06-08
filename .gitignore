@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# 官方数据、评测结果和提交包不进入公开仓库
+server/data/
+data/
+drivers.json
+cargo_dataset.jsonl
+demo_docs_release_*/
+pair_eval_runs/
+proxy_eval_runs/
+analysis/
+versioned_submissions/
+experiments/
+*.zip
+*.log
+
+# 本地配置与密钥
+config.json
+*.key
+*.secret
+
