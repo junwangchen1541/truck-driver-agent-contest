@@ -87,9 +87,7 @@ Agent 需要选择一种动作：
 
 详细复盘见：
 
-- [项目复盘](docs/postmortem.md)
-- [验证集与隐藏榜经验](docs/validation_lessons.md)
-- [偏好解析设计](docs/preference_parsing.md)
+- [项目复盘](docs/retrospective.md)
 
 ## 本地安全检查
 
